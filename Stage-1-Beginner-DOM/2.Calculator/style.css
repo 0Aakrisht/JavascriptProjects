@@ -1,0 +1,51 @@
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1px;
+    margin-top: 60px;
+    border: solid black 2px;
+    width: fit-content;
+    padding: 10px;        
+    margin-left: auto;    
+    margin-right: auto;
+}
+.heading{
+    font-size: 20px;
+    margin-bottom: 1px;
+}
+.container{
+    display: grid;
+    grid-template-rows: 40px 40px 40px 40px  ;
+    grid-template-columns: repeat(4, 40px);
+    grid-template-areas: "q q q q" "h i j k " "e f g o" "b c d n" "a l m p";
+}
+button:hover{
+background-color: #0056b3;
+  transform: scale(1.05); 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); 
+}
+.zero{ grid-area : a ; }
+.one{ grid-area: b;}
+.two{ grid-area : c ;}
+.three{ grid-area : d ;}
+.four{ grid-area: e;}
+.five{ grid-area: f;}
+.six{ grid-area: g;}
+.seven{ grid-area: h;}
+.eight{ grid-area: i;}
+.nine{ grid-area: j;}
+.clear{ grid-area: k;}
+.add{ grid-area: l;}
+.subtract{ grid-area: m;}
+.multiply{ grid-area: n;}
+.divide{ grid-area: o;}
+.equalsTO{ grid-area: p;}
+
+.output {
+    grid-area: q;
+    border: 2px solid black;
+    padding-bottom: 20px;
+    
+}

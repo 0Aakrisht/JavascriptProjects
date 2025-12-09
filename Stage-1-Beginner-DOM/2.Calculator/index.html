@@ -3,9 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <div class="main">
+        <h1 class="heading">Simple Calculator</h1>
+        <div class="container">   
+            <p class="output"></p>
+        <button class="nine" onclick="callNine()">9</button>
+        <button class="eight" onclick="callEight()">8</button>
+        <button class="seven" onclick="callSeven()">7</button>
+        <button class="six" onclick="callSix()">6</button>
+        <button class="five" onclick="callFive()">5</button>
+        <button class="four" onclick="callFour()">4</button>
+        <button class="three" onclick="callThree()">3</button>
+        <button class="two" onclick="callTwo()">2</button>
+        <button class="one" onclick="callOne()">1</button>
+        <button class="zero" onclick="callZero()">0</button>
+        <button class="clear" onclick="callClear()" style="color:red;">C</button>
+        <button class="add" onclick="callAdd()"><span>&#43;</span></button>
+        <button class="subtract" onclick="callSubtract()">-</button>
+        <button class="multiply" onclick="callMultiply()">*</button>
+        <button class="divide" onclick="callDivide()">/</button>
+        <button class="equalsTO" onclick="callequalsTo()">=</button>
+    </div>
+    </div>
+    <script src="main.js"></script>
 </body>
 </html>
