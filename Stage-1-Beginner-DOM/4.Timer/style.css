@@ -1,5 +1,16 @@
+*{
+    background-color: antiquewhite;
+}
+.heading{
+    text-align: center;
+    margin-top: 60px;
+}
 .output{
     text-align: center;
 }
 .buttons{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
 }

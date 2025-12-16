@@ -30,5 +30,5 @@ function callStop(){
 function callReset(){
     clearInterval(inter);
     seconds = 0
-    output.innerHTML = 0 ;
+    output.innerHTML = "00 hrs : 00 mins : 00 secs" ;
 }
