@@ -1,0 +1,17 @@
+*{
+    background-color: antiquewhite;
+}
+.main{
+    margin-top:50px ;
+    display: flex;
+    justify-content: space-around;
+    gap: 5rem;
+}
+.colour{
+    height: 200px;
+    width: 200px;
+    border: 1px solid black; 
+}
+.hex-code{
+    margin-left: 20px;
+}
